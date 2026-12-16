@@ -119,9 +119,7 @@ Due to GitHub file size limitations, the PBIX file is hosted externally.
 
 ---
 
-
 ## Author
 
-**Rohit Singh**  
-NITK Surathkal 
-
+**J. Charan Reddy**  
+Data Analytics Portfolio Project · March 2026
